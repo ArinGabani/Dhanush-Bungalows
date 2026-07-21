@@ -5,7 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/react"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import ProjectInfo from "./pages/ProjectInfo"
-const Gallery = lazy(() => import("./pages/Gallery"));
+import Gallery from "./pages/Gallery"
 import About from "./pages/About"
 import Contact from "./pages/Contact"
 import Blog from "./pages/Blog"
