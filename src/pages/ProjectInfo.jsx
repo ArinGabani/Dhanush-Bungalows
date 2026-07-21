@@ -14,9 +14,8 @@ const fadeUp = {
 
 const ProjectInfo = () => {
   return (
-
+    
     <div className="relative min-h-screen bg-[#fdf8f8] text-[#2a2a2a] overflow-hidden">
-
       {/* SOFT PREMIUM GLOW */}
       <div className="absolute top-[-100px] left-[-100px] w-[400px] h-[400px] bg-[#d8a8aa] opacity-20 blur-[120px] rounded-full"></div>
       <div className="absolute bottom-[-120px] right-[-120px] w-[500px] h-[500px] bg-[#f3d6d8] opacity-30 blur-[150px] rounded-full"></div>
@@ -1767,6 +1766,7 @@ const ProjectInfo = () => {
 
       </div>
     </div>
+    
   );
 };
 
