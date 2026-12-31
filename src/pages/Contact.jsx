@@ -357,7 +357,7 @@ export default function Contact() {
                     <p className="mt-6 text-[#666] leading-[2] text-lg max-w-xl">
                       Block no 133, Dhanush Bungalows Road,
                       Near Gaurav Path Road,
-                      Surat, Gujarat — 395007
+                      Surat, Gujarat — 395005
                     </p>
 
                     {/* MINI TAG */}
@@ -541,7 +541,7 @@ export default function Contact() {
                 />
                 <iframe
                   title="Dhanush Bungalows Location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1682.786092914449!2d72.75925363847861!3d21.228742295320522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04d007bbba167%3A0x1afbc56fea8f3ef4!2sDHANUSH%20BUNGALOWS!5e1!3m2!1sen!2sin!4v1779715474512!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1682.786092914449!2d72.75925363847861!3d21.228742295320522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04d007bbba167%3A0x1afbc56fea8f3ef4!2sDHANUSH%20BUNGALOWS!5e1!3m2!1sen!2sin!4v1779715474512!5m2!1sen!2sin"
                   width="100%"
                   height="380"
                   style={{ border: 0, display: "block", filter: "saturate(0.8) sepia(0.1)" }}
